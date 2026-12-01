@@ -18,11 +18,11 @@ Program Studi Sains Data — Institut Teknologi Sumatera
 
 Ketepatan waktu pengiriman merupakan indikator pemenuhan Service Level Agreement (SLA). Proyek ini merancang sistem prediksi status SLA sebelum hasil akhir pengiriman diketahui untuk membantu tim operasional logistik mengidentifikasi risiko ketidakterpenuhan SLA.
 
-Rumusan masalah: 
+Rumusan masalah:
 
-(1) bagaimana membangun model klasifikasi status SLA berdasarkan fitur yang tersedia saat prediksi
-(2) bagaimana mengintegrasikan versioning, experiment tracking, registry, serving dan pengujian
-(3) bagaimana mendeteksi drift, mengevaluasi performa dan memperbarui model melalui retraining?
+1. Bagaimana membangun model klasifikasi status SLA berdasarkan fitur yang tersedia saat prediksi?
+2. Bagaimana mengintegrasikan versioning, experiment tracking, registry, serving, dan pengujian?
+3. Bagaimana mendeteksi drift, mengevaluasi performa, dan memperbarui model melalui retraining?
 
 ## 3. Dataset dan simulasi data baru
 
